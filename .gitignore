@@ -1,0 +1,26 @@
+# Compiled files
+*.exe
+*.out
+*.class
+*.pyc
+
+# VS Code
+.vscode/
+
+# Code Runner temp files
+tempCodeRunnerFile.*
+
+# Logs
+*.log
+
+# PDFs & Documents
+*.pdf
+*.docx
+*.doc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/

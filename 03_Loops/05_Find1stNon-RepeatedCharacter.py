@@ -1,0 +1,7 @@
+input_str = "teeterachedngecfshd"
+
+for char in input_str:
+    if input_str.count(char) == 1:
+        print("Non-Repeated Char is:", char)
+        break
+    
