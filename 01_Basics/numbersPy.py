@@ -6,7 +6,6 @@ print(1 == 2 < 3)
 import math
 print(math.trunc(2.8))
 print(math.floor(3.5))
-
 print(oct(64))
 print(hex(64))
 print(bin(64))
